@@ -1,0 +1,12 @@
+
+CREATE DATABASE medical_shop;
+USE medical_shop;
+
+CREATE TABLE branches(id INT AUTO_INCREMENT PRIMARY KEY,name VARCHAR(50));
+INSERT INTO branches(name) VALUES ('Branch A'),('Branch B'),('Branch C');
+
+CREATE TABLE products(id INT AUTO_INCREMENT PRIMARY KEY,name VARCHAR(100),price DECIMAL(10,2));
+
+CREATE TABLE stock(id INT AUTO_INCREMENT PRIMARY KEY,branch_id INT,product_id INT,quantity INT);
+
+CREATE TABLE bills(id INT AUTO_INCREMENT PRIMARY KEY,branch_id INT,total DECIMAL(10,2),created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);

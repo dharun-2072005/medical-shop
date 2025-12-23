@@ -1,0 +1,16 @@
+# Backend
+backend/node_modules/
+
+# Frontend
+frontend-react/node_modules/
+
+# Env files
+.env
+
+# Build folders
+build/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
